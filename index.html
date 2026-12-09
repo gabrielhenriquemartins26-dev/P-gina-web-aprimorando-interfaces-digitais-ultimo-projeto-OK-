@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Martins | Blog de Futebol</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div>
+        <h1>Blog de Futebol</h1>
+        <p>Vou compartilhar conhecimentos sobre futebol, partidas e táticas.</p>
+      </div>
+      <button id="btnModoEscuro" onclick="alternarModoEscuro()">🌙 Modo Escuro</button>
+    </div>
+  </header>
+
+  <main class="posts-container">
+    <!-- Post 1 -->
+    <article class="card">
+      <div class="badge-icone badge-azul">⚽</div>
+      <h2>Detalhes que fazem a diferença no gramado</h2>
+      <p class="autor">Por: Gabriel Martins</p>
+      <p class="texto-post">
+        O tipo de chuteira, o corte do gramado e o controle da bola influenciam o domínio e a precisão nos primeiros toques da partida.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol.jpeg" alt="Imagem relacionada a futebol 1">
+      </div>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 2 -->
+    <article class="card">
+      <div class="badge-icone badge-vermelho">🏆</div>
+      <h2>Organização tática e ocupação de espaços</h2>
+      <p class="autor">Por: Gabriel Martins</p>
+      <p class="texto-post">
+        Manter boas distâncias entre as linhas facilita a saída de bola, cria opções de passe e ajuda a controlar o ritmo do jogo.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol 2.jpg" alt="Táticas e jogadas no futebol 2">
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">História do Futebol</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 3 -->
+    <article class="card">
+      <div class="badge-icone badge-verde">👟</div>
+      <h2>Resistência e ritmo até o apito final</h2>
+      <p class="autor">Por: Gabriel Martins</p>
+      <p class="texto-post">
+        O condicionamento físico bem trabalhado sustenta sprints curtos, atenção nas jogadas e menor desgaste nos minutos finais.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol3.png" alt="Preparação física no futebol 3">
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">Guia Esportivo</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blog de Futebol — Desenvolvido por Gabriel Martins</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
